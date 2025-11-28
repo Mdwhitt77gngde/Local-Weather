@@ -1,0 +1,117 @@
+{
+  "austin": {
+    "name": "Austin",
+    "temperature_c": 21,
+    "condition": "Partly Cloudy",
+    "humidity": 55,
+    "forecast": [
+      {
+        "date": "2025-11-14",
+        "temp_c": 20,
+        "condition": "Sunny"
+      },
+      {
+        "date": "2025-11-15",
+        "temp_c": 19,
+        "condition": "Cloudy"
+      },
+      {
+        "date": "2025-11-16",
+        "temp_c": 18,
+        "condition": "Rain"
+      }
+    ]
+  },
+  "houston": {
+    "name": "Houston",
+    "temperature_c": 24,
+    "condition": "Humid",
+    "humidity": 70,
+    "forecast": [
+      {
+        "date": "2025-11-14",
+        "temp_c": 23,
+        "condition": "Cloudy"
+      },
+      {
+        "date": "2025-11-15",
+        "temp_c": 25,
+        "condition": "Sunny"
+      },
+      {
+        "date": "2025-11-16",
+        "temp_c": 22,
+        "condition": "Thunderstorms"
+      }
+    ]
+  },
+  "dallas": {
+    "name": "Dallas",
+    "temperature_c": 17,
+    "condition": "Clear",
+    "humidity": 45,
+    "forecast": [
+      {
+        "date": "2025-11-14",
+        "temp_c": 16,
+        "condition": "Sunny"
+      },
+      {
+        "date": "2025-11-15",
+        "temp_c": 15,
+        "condition": "Clear"
+      },
+      {
+        "date": "2025-11-16",
+        "temp_c": 14,
+        "condition": "Partly Cloudy"
+      }
+    ]
+  },
+  "new york": {
+    "name": "New York",
+    "temperature_c": 8,
+    "condition": "Cold",
+    "humidity": 60,
+    "forecast": [
+      {
+        "date": "2025-11-14",
+        "temp_c": 7,
+        "condition": "Snow"
+      },
+      {
+        "date": "2025-11-15",
+        "temp_c": 6,
+        "condition": "Cloudy"
+      },
+      {
+        "date": "2025-11-16",
+        "temp_c": 5,
+        "condition": "Sunny"
+      }
+    ]
+  },
+  "san francisco": {
+    "name": "San Francisco",
+    "temperature_c": 15,
+    "condition": "Fog",
+    "humidity": 80,
+    "forecast": [
+      {
+        "date": "2025-11-14",
+        "temp_c": 14,
+        "condition": "Fog"
+      },
+      {
+        "date": "2025-11-15",
+        "temp_c": 16,
+        "condition": "Sunny"
+      },
+      {
+        "date": "2025-11-16",
+        "temp_c": 15,
+        "condition": "Cloudy"
+      }
+    ]
+  }
+}
